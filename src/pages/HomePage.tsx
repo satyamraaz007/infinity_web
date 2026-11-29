@@ -7,6 +7,7 @@ import { IndustriesSection } from '@/components/home/IndustriesSection';
 import { ProjectsSection } from '@/components/home/ProjectsSection';
 import { ProcessSection } from '@/components/home/ProcessSection';
 import { CertificationsSection } from '@/components/home/CertificationsSection';
+import { BlogPreview } from '@/components/home/BlogPreview';
 
 export function HomePage() {
     return (
@@ -20,6 +21,7 @@ export function HomePage() {
             <ProjectsSection />
             <ProcessSection />
             <CertificationsSection />
+            <BlogPreview />
             {/* <ResourcesPreview /> */}
             {/* <ContactCTA /> */}
         </>

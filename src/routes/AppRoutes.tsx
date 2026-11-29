@@ -8,6 +8,8 @@ import { ContactPage } from '@/pages/ContactPage';
 import { ProductsPage } from '@/pages/ProductsPage';
 import { CategoryPage } from '@/pages/CategoryPage';
 import { ProductDetailPage } from '@/pages/ProductDetailPage';
+import { BlogPage } from '@/pages/BlogPage';
+import { BlogDetailPage } from '@/pages/BlogDetailPage';
 
 export function AppRoutes() {
     return (
@@ -19,6 +21,8 @@ export function AppRoutes() {
                 <Route path="/products/:categorySlug" element={<CategoryPage />} />
                 <Route path="/products/:categorySlug/:productSlug" element={<ProductDetailPage />} />
                 <Route path="/applications" element={<ApplicationsPage />} />
+                <Route path="/blog" element={<BlogPage />} />
+                <Route path="/blog/:slug" element={<BlogDetailPage />} />
                 <Route path="/resources" element={<ResourcesPage />} />
                 <Route path="/contact" element={<ContactPage />} />
             </Route>

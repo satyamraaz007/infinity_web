@@ -141,6 +141,7 @@ export const navigation: NavigationItem[] = [
         ]
     },
     { label: 'Applications', href: '/applications' },
+    { label: 'Blog', href: '/blog' },
     { label: 'Resources', href: '/resources' },
     { label: 'Contact', href: '/contact' },
 ];
